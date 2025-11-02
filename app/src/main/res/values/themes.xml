@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+<!--    &lt;!&ndash; Base application theme. &ndash;&gt;-->
+<!--    <style name="Base.Theme.NavigationDrawer" parent="Theme.Material3.DayNight.NoActionBar">-->
+<!--        &lt;!&ndash; Customize your light theme here. &ndash;&gt;-->
+<!--        &lt;!&ndash; <item name="colorPrimary">@color/my_light_primary</item> &ndash;&gt;-->
+<!--    </style>-->
+
+<!--    <style name="Theme.NavigationDrawer" parent="Base.Theme.NavigationDrawer" />-->
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.NavigationDrawer" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- لون التطبيق الأساسي -->
+        <item name="colorPrimary">#4CAF50</item>
+
+        <!-- لون النسخة الأفتح أو الداكنة من اللون الأساسي -->
+        <item name="colorPrimaryContainer">#CD7BBA7E</item>
+
+        <!-- لون النص أو الأيقونات فوق اللون الأساسي -->
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- لون شريط الحالة (Status Bar) -->
+        <item name="android:statusBarColor">#CD7BBA7E</item>
+
+        <!-- لجعل الأيقونات والنص في الأعلى غامقة أو فاتحة حسب الخلفية -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- الثيم المستخدم فعلاً -->
+    <style name="Theme.NavigationDrawer" parent="Base.Theme.NavigationDrawer" />
+</resources>
+
+
